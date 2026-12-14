@@ -1,0 +1,18 @@
+journal_date,gl_account,cost_centre,debit,credit,description,reversing
+2026-11-30,5100,CC300-Finance,340.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,5200,CC100-Operations,12400.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6100,CC200-Sales,170.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6100,CC500-Warehouse,630.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6110,CC100-Operations,425.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6200,CC300-Finance,1850.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6300,CC200-Sales,1700.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6300,CC300-Finance,2400.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6300,CC500-Warehouse,15000.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6310,CC500-Warehouse,4405.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6320,CC500-Warehouse,615.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6400,CC500-Warehouse,2500.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6500,CC100-Operations,7500.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6600,CC300-Finance,425.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6700,CC400-IT,340.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,6800,CC300-Finance,1500.0,0.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y
+2026-11-30,2100,BALANCE SHEET,0.0,52200.0,Month-end OpEx accrual Nov 2026 (auto-reverse 1st of next month),Y

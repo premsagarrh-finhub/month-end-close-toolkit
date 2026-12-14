@@ -1,0 +1,10 @@
+po_number,supplier,exception,detail,suggested_action,accrual
+PO-2026005,Evergreen Facilities,AGED_GRNI,135 days since first receipt,Chase supplier for invoice or review for write-back,1440.0
+PO-2026008,Harbour Packaging,AGED_GRNI,119 days since first receipt,Chase supplier for invoice or review for write-back,340.0
+PO-2026009,Ironside Security,INVOICED_NOT_RECEIVED,Invoiced 12 vs received 6,"Check for missing GRN; if goods not received, treat as prepayment",0.0
+PO-2026013,Cobalt IT Solutions,PRICE_VARIANCE,Invoice price 280.00 vs PO 250.00,Query with procurement before approving invoice,0.0
+PO-2026014,Delta Office Supplies,AGED_GRNI,130 days since first receipt,Chase supplier for invoice or review for write-back,7500.0
+PO-2026017,Granite Insurance Brokers,MISSING_COST_CENTRE,PO has no cost centre,Get cost centre from budget holder before posting,0.0
+PO-2026021,Apex Fleet Services,OVER_RECEIPT,Received 14 vs ordered 12,Confirm with warehouse; raise PO amendment,630.0
+PO-2026021,Apex Fleet Services,AGED_GRNI,118 days since first receipt,Chase supplier for invoice or review for write-back,630.0
+PO-2026026,Fulcrum Recruitment,AGED_GRNI,129 days since first receipt,Chase supplier for invoice or review for write-back,1850.0

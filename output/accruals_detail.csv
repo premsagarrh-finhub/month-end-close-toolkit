@@ -1,0 +1,18 @@
+source,po_number,supplier,description,gl_account,cost_centre,qty_ordered,qty_received,qty_invoiced,unit_price,accrual
+GRNI,PO-2026001,Apex Fleet Services,Vehicle maintenance,6100,CC200-Sales,2.0,2.0,0.0,85.0,170.0
+GRNI,PO-2026002,Brightline Fuel Cards,Fuel,6110,CC100-Operations,10.0,10.0,5.0,85.0,425.0
+GRNI,PO-2026003,Cobalt IT Solutions,IT services,6400,CC500-Warehouse,10.0,10.0,0.0,250.0,2500.0
+GRNI,PO-2026005,Evergreen Facilities,Cleaning & facilities,6300,CC300-Finance,12.0,12.0,0.0,120.0,1440.0
+GRNI,PO-2026007,Granite Insurance Brokers,Insurance,6600,CC300-Finance,5.0,5.0,0.0,85.0,425.0
+GRNI,PO-2026008,Harbour Packaging,Packaging materials,5100,CC300-Finance,8.0,8.0,4.0,85.0,340.0
+GRNI,PO-2026014,Delta Office Supplies,Office supplies,6500,CC100-Operations,20.0,20.0,10.0,750.0,7500.0
+GRNI,PO-2026015,Evergreen Facilities,Cleaning & facilities,6300,CC300-Finance,2.0,2.0,0.0,480.0,960.0
+GRNI,PO-2026019,Ironside Security,Site security,6300,CC200-Sales,20.0,20.0,0.0,85.0,1700.0
+GRNI,PO-2026020,Juniper Marketing,Marketing,6700,CC400-IT,8.0,8.0,4.0,85.0,340.0
+GRNI,PO-2026021,Apex Fleet Services,Vehicle maintenance,6100,CC500-Warehouse,12.0,14.0,0.0,45.0,630.0
+GRNI,PO-2026025,Evergreen Facilities,Cleaning & facilities,6300,CC500-Warehouse,20.0,20.0,0.0,750.0,15000.0
+GRNI,PO-2026026,Fulcrum Recruitment,Agency staff,6200,CC300-Finance,2.0,2.0,1.0,1850.0,1850.0
+Recurring,3-month average,Northern Power Supply,Electricity - depot,6310,CC500-Warehouse,,,,,4405.0
+Recurring,3-month average,Riverside Water Co,Water rates,6320,CC500-Warehouse,,,,,615.0
+Recurring,3-month average,Ledgerly Accountants,Audit fee (1/12 of annual),6800,CC300-Finance,,,,,1500.0
+Recurring,Manager override,Swift Couriers,Subcontracted deliveries,5200,CC100-Operations,,,,,12400.0
