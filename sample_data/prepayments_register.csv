@@ -1,0 +1,7 @@
+ref,supplier,description,gl_expense,cost_centre,invoice_amount,service_start,service_end
+PP-001,Granite Insurance Brokers,Fleet insurance 12m,6600,CC100-Operations,36000,2026-04-01,2027-03-31
+PP-002,CloudDesk,ERP annual licence,6420,CC400-IT,14400,2026-09-01,2027-08-31
+PP-003,Evergreen Facilities,Depot rent Q4 (quarter in advance),6330,CC500-Warehouse,27000,2026-10-01,2026-12-31
+PP-004,Juniper Marketing,Trade show stand 2027,6700,CC200-Sales,8400,2027-02-01,2027-02-28
+PP-005,Ironside Security,CCTV maintenance 6m,6300,CC500-Warehouse,4800,2026-07-01,2026-12-31
+PP-006,Cobalt IT Solutions,Cyber security training 12m,6400,CC400-IT,6000,2025-12-01,2026-11-30

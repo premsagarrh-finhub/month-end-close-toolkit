@@ -1,0 +1,7 @@
+supplier,description,gl_account,cost_centre,aug_actual,sep_actual,oct_actual,invoice_received,override_amount
+Northern Power Supply,Electricity - depot,6310,CC500-Warehouse,4210,4385,4620,N,
+Riverside Water Co,Water rates,6320,CC500-Warehouse,610,595,640,N,
+Signal Mobile Ltd,Mobile phones,6410,CC100-Operations,1180,1210,1195,Y,
+Ledgerly Accountants,Audit fee (1/12 of annual),6800,CC300-Finance,1500,1500,1500,N,
+Swift Couriers,Subcontracted deliveries,5200,CC100-Operations,8900,9650,11200,N,12400
+CloudDesk,SaaS licences,6420,CC400-IT,2300,2300,2300,Y,
